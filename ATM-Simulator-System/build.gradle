@@ -1,0 +1,16 @@
+plugins {
+    id 'application'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+application {
+    mainClass = 'ASimulatorSystem.Login'
+}
+
+dependencies {
+    runtimeOnly 'com.mysql:mysql-connector-j:8.4.0'
+}

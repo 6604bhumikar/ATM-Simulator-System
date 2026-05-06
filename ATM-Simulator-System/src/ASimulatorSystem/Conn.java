@@ -7,14 +7,16 @@ public class Conn{
     Statement s;
     public Conn(){  
         try{  
-            Class.forName("com.mysql.cj.jdbc.Driver");  
-            c =DriverManager.getConnection("jdbc:mysql:///bankmanagementsystem","root","root");    
+            try {
+                Class.forName("com.mysql.cj.jdbc.Driver");
+            } catch (ClassNotFoundException ex) {
+                Class.forName("com.mysql.jdbc.Driver");
+            }
+            c =DriverManager.getConnection("jdbc:mysql://localhost:3306/bankmanagementsystem","root","root");
             s =c.createStatement(); 
-           
-          
-            
         }catch(Exception e){ 
-            System.out.println(e);
+            System.out.println("Database connection failed. Make sure MySQL is running, the Connector/J driver is on the classpath, and the bankmanagementsystem database exists.");
+            e.printStackTrace();
         }  
     }  
 }  

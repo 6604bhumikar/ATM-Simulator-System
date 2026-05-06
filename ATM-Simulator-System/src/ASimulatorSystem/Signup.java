@@ -4,7 +4,6 @@ import java.awt.*;
 import java.awt.event.*;
 import javax.swing.*;
 import java.sql.*;
-import com.toedter.calendar.JDateChooser;
 import java.util.*;
 
 public class Signup extends JFrame implements ActionListener{
@@ -13,7 +12,7 @@ public class Signup extends JFrame implements ActionListener{
     JTextField t1,t2,t3,t4,t5,t6,t7;
     JRadioButton r1,r2,r3,r4,r5;
     JButton b;
-    JDateChooser dateChooser;
+    JTextField dateChooser;
     
     
     Random ran = new Random();
@@ -134,8 +133,8 @@ public class Signup extends JFrame implements ActionListener{
         groupstatus.add(r4);
         groupstatus.add(r5);
         
-        dateChooser = new JDateChooser();
-	//dateChooser.setBorder(new LineBorder(new Color(0, 0, 0), 1, true));
+        dateChooser = new JTextField();
+        dateChooser.setFont(new Font("Raleway", Font.BOLD, 14));
 	dateChooser.setForeground(new Color(105, 105, 105));
 	dateChooser.setBounds(137, 337, 200, 29);
 	add(dateChooser);
@@ -234,7 +233,7 @@ public class Signup extends JFrame implements ActionListener{
         String formno = first;
         String name = t1.getText();
         String fname = t2.getText();
-        String dob = ((JTextField) dateChooser.getDateEditor().getUiComponent()).getText();
+        String dob = dateChooser.getText();
         String gender = null;
         if(r1.isSelected()){ 
             gender = "Male";

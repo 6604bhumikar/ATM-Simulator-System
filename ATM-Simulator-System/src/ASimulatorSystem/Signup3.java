@@ -256,7 +256,7 @@ public class Signup3 extends JFrame implements ActionListener{
         try{
             if(ae.getSource()==b1){
                 
-                if(atype.equals("")){
+                if(atype == null || atype.equals("")){
                     JOptionPane.showMessageDialog(null, "Fill all the required fields");
                 }else{
                     Conn c1 = new Conn();
