@@ -8,7 +8,7 @@ java {
 }
 
 application {
-    mainClass = 'ASimulatorSystem.Login'
+    mainClass = project.findProperty('mainClass') ?: 'ASimulatorSystem.Login'
 }
 
 dependencies {

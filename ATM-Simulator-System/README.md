@@ -34,6 +34,19 @@ gradle run
 
 Gradle downloads the MySQL Connector/J runtime dependency automatically.
 
+If MySQL is not available, the app starts a built-in demo database. You can sign in with:
+
+```text
+Card number: 5040936000004184
+PIN: 1234
+```
+
+You can also verify the main ATM flows from the command line:
+
+```powershell
+gradle run -PmainClass=ASimulatorSystem.FeatureSmokeTest
+```
+
 ## Run with NetBeans
 
 Open the `ATM-Simulator-System` folder as a NetBeans Java project and run it. The main class is:

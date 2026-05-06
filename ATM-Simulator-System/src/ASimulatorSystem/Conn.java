@@ -14,9 +14,11 @@ public class Conn{
             }
             c =DriverManager.getConnection("jdbc:mysql://localhost:3306/bankmanagementsystem","root","root");
             s =c.createStatement(); 
-        }catch(Exception e){ 
-            System.out.println("Database connection failed. Make sure MySQL is running, the Connector/J driver is on the classpath, and the bankmanagementsystem database exists.");
-            e.printStackTrace();
+        }catch(Exception e){
+            System.out.println("Database connection failed: " + e.getMessage());
+            System.out.println("Make sure MySQL is running, the Connector/J driver is on the classpath, and the bankmanagementsystem database exists.");
+            System.out.println("Starting built-in demo database instead.");
+            s = DemoDatabase.createStatement();
         }  
     }  
 }  
