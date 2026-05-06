@@ -54,3 +54,24 @@ Open the `ATM-Simulator-System` folder as a NetBeans Java project and run it. Th
 ```text
 ASimulatorSystem.Login
 ```
+
+## Run as a Website
+
+The browser version is in the `web` folder. From the project folder, run:
+
+```powershell
+npm start
+```
+
+Then open:
+
+```text
+http://localhost:8080/web/
+```
+
+Demo login:
+
+```text
+Card number: 5040936000004184
+PIN: 1234
+```
